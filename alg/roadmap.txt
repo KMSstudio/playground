@@ -1,0 +1,41 @@
+Dynamic Programming: State Design, Transitions, and State Compression
+Bitmask DP: Subset Enumeration and Subset Partitioning
+Knapsack DP: 0/1, Unbounded, and Bounded Knapsack
+Sequence DP: LIS, LCS, and Edit Distance
+Interval DP and Partition DP
+Tree DP and Rerooting
+Digit DP
+Backtracking, Pruning, and Memoization
+Meet-in-the-Middle
+Prefix Sums, Difference Arrays, and Prefix XOR
+Two Pointers and Sliding Window
+Monotonic Stack and Next Greater/Smaller Element
+Monotonic Deque and Sliding Window Optimization
+Binary Search on Answer and Monotone Predicates
+Greedy Algorithms: Exchange Arguments and Counterexamples
+Coordinate Compression
+Fenwick Tree (Binary Indexed Tree)
+Segment Tree: Range Queries and Point Updates
+Lazy Propagation: Range Updates
+Segment Trees with Custom Aggregation and Boundary Search
+Sparse Table and Static Range Queries
+Sweep Line and Event Processing
+Offline Queries and Query Reordering
+Ordered Sets, Multisets, and Balanced Search Trees
+Heaps, Indexed Heaps, and Lazy Deletion
+Disjoint Set Union: Path Compression and Union by Size
+Weighted Union-Find (Potential DSU)
+Topological Sorting and DAG DP
+Shortest Paths: Dijkstra, 0-1 BFS, and Bellman-Ford
+State-Space Shortest Paths and Multi-Source BFS
+Strongly Connected Components and Graph Condensation
+Minimum Spanning Trees: Kruskal and Prim
+Eulerian Paths and Circuits
+Bridges and Articulation Points
+Binary Lifting and Lowest Common Ancestor
+Bipartite Matching and Augmenting Paths
+Maximum Flow and Minimum Cut
+Trie and Prefix-Based Search
+String Matching: KMP and Z-Algorithm
+Rolling Hash and Collision Handling
+Amortized Analysis and Online versus Offline Algorithms
